@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **88 issue(s)** across 258 context files.
+⚠ **90 issue(s)** across 259 context files.
 
 ### stale (29)
 - `context/README.md` — 215d old (threshold 180d)
@@ -194,19 +194,21 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/systems/calibre.md` — 201d old (threshold 180d)
 - _…and 14 more_
 
-### missing-updated (3)
+### missing-updated (4)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
+- `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (3)
+### missing-tags (4)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
+- `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 
 ### missing-frontmatter (45)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -242,7 +244,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-11-30 12:03:51** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-11-30 14:26:32** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
