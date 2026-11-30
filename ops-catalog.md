@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **90 issue(s)** across 259 context files.
+⚠ **91 issue(s)** across 260 context files.
 
 ### stale (29)
 - `context/README.md` — 215d old (threshold 180d)
@@ -210,7 +210,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 
-### missing-frontmatter (45)
+### missing-frontmatter (46)
 - `context/self/recovery-2026-08.md` — no-frontmatter
 - `context/skills/annual-plan/SKILL.md` — no-frontmatter
 - `context/skills/planning-sprint/SKILL.md` — no-frontmatter
@@ -225,8 +225,8 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/systems/notion-guides/cl-bot.md` — no-frontmatter
 - `context/systems/notion-guides/n8n-automations.md` — no-frontmatter
 - `context/systems/notion-guides/pd-todoist-automation.md` — no-frontmatter
-- `context/systems/plan-runs.md` — no-frontmatter
-- _…and 30 more_
+- `context/systems/pixieset-migration.md` — no-frontmatter
+- _…and 31 more_
 
 ### broken-see-also (6)
 - `context/systems/audiobook-pipeline.md` — ../../output/audiobook-handoff-2026-05-05.md
@@ -244,7 +244,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-11-30 17:24:43** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-11-30 17:37:35** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
