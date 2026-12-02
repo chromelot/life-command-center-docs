@@ -294,6 +294,10 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 - **Setup docs**: `mcp/zapier/README.md` — copy `mcp/zapier/zapier.env.example` → `secrets/zapier.env`
 - **Smoke test**: `cd mcp/zapier && node test-zapier.mjs`
 
+### paperform — migration only (forms are moving into Turbo Gear)
+
+Paperform is being replaced by Turbo Gear forms (`systems/tg-forms.md`). Use this MCP to read the old account during that move. Do not build new Paperform workflows.
+
 ### paperform — forms, submissions, e-sign (Paperform + Papersign API)
 
 - **Location**: `mcp/paperform/` in workspace (local Node MCP, live Paperform API)
