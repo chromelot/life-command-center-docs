@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **95 issue(s)** across 270 context files.
+⚠ **97 issue(s)** across 271 context files.
 
 ### stale (29)
 - `context/README.md` — 218d old (threshold 180d)
@@ -194,10 +194,11 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/systems/audiobook-pipeline.md` — 211d old (threshold 180d)
 - _…and 14 more_
 
-### missing-updated (5)
+### missing-updated (6)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
+- `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 
@@ -205,10 +206,11 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (5)
+### missing-tags (6)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
+- `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 
@@ -246,7 +248,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-03 07:13:27** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-03 07:16:02** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
