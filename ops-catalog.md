@@ -174,25 +174,25 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **94 issue(s)** across 269 context files.
+⚠ **95 issue(s)** across 269 context files.
 
-### stale (29)
-- `context/README.md` — 217d old (threshold 180d)
-- `context/archive/gmail-spam-filter-guide.md` — 217d old (threshold 180d)
-- `context/archive/knack-migration-status.md` — 217d old (threshold 180d)
-- `context/archive/teams-chats.md` — 217d old (threshold 180d)
-- `context/family/index.md` — 217d old (threshold 180d)
-- `context/projects/plex-media-stack.md` — 189d old (threshold 180d)
-- `context/research/index.md` — 217d old (threshold 180d)
-- `context/research/llm-context-architecture.md` — 217d old (threshold 180d)
-- `context/self/admin.md` — 217d old (threshold 180d)
-- `context/self/dating.md` — 184d old (threshold 180d)
-- `context/self/index.md` — 217d old (threshold 180d)
-- `context/self/social.md` — 217d old (threshold 180d)
-- `context/skills/index.md` — 217d old (threshold 180d)
-- `context/systems/audiobook-pipeline.md` — 210d old (threshold 180d)
-- `context/systems/calibre.md` — 203d old (threshold 180d)
-- _…and 14 more_
+### stale (30)
+- `context/README.md` — 218d old (threshold 180d)
+- `context/archive/gmail-spam-filter-guide.md` — 218d old (threshold 180d)
+- `context/archive/knack-migration-status.md` — 218d old (threshold 180d)
+- `context/archive/teams-chats.md` — 218d old (threshold 180d)
+- `context/family/index.md` — 218d old (threshold 180d)
+- `context/projects/plex-media-stack.md` — 190d old (threshold 180d)
+- `context/research/index.md` — 218d old (threshold 180d)
+- `context/research/llm-context-architecture.md` — 218d old (threshold 180d)
+- `context/self/admin.md` — 218d old (threshold 180d)
+- `context/self/current-priorities.md` — 15d old (threshold 14d)
+- `context/self/dating.md` — 185d old (threshold 180d)
+- `context/self/index.md` — 218d old (threshold 180d)
+- `context/self/social.md` — 218d old (threshold 180d)
+- `context/skills/index.md` — 218d old (threshold 180d)
+- `context/systems/audiobook-pipeline.md` — 211d old (threshold 180d)
+- _…and 15 more_
 
 ### missing-updated (5)
 - `context/archive/skills/execution-plan-author.md`
@@ -246,7 +246,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-02 16:50:19** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-02 20:24:43** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
