@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **95 issue(s)** across 269 context files.
+⚠ **96 issue(s)** across 270 context files.
 
 ### stale (30)
 - `context/README.md` — 218d old (threshold 180d)
@@ -212,7 +212,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 
-### missing-frontmatter (47)
+### missing-frontmatter (48)
 - `context/self/recovery-2026-08.md` — no-frontmatter
 - `context/skills/annual-plan/SKILL.md` — no-frontmatter
 - `context/skills/planning-sprint/SKILL.md` — no-frontmatter
@@ -221,14 +221,14 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/systems/cursor-team-rules.md` — no-frontmatter
 - `context/systems/delivery-benchmarks.md` — no-frontmatter
 - `context/systems/knack-assets.md` — no-frontmatter
+- `context/systems/marketing-sites.md` — no-frontmatter
 - `context/systems/media-ingest-rotate.md` — no-frontmatter
 - `context/systems/notion-databases.md` — no-frontmatter
 - `context/systems/notion-guides/cl-bot-first-time-setup.md` — no-frontmatter
 - `context/systems/notion-guides/cl-bot.md` — no-frontmatter
 - `context/systems/notion-guides/n8n-automations.md` — no-frontmatter
 - `context/systems/notion-guides/pd-todoist-automation.md` — no-frontmatter
-- `context/systems/pixieset-migration.md` — no-frontmatter
-- _…and 32 more_
+- _…and 33 more_
 
 ### broken-see-also (6)
 - `context/systems/audiobook-pipeline.md` — ../../output/audiobook-handoff-2026-05-05.md
@@ -246,7 +246,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-02 20:27:44** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-02 20:35:30** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
