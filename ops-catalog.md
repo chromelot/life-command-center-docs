@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **99 issue(s)** across 274 context files.
+⚠ **99 issue(s)** across 275 context files.
 
 ### stale (29)
 - `context/README.md` — 218d old (threshold 180d)
@@ -248,7 +248,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-03 15:09:43** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-03 16:09:44** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
