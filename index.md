@@ -2,7 +2,7 @@
 
 Human-readable docs mirrored from the private workspace. **Edit in GitHub:** [`life-command-center`](https://github.com/chromelot/life-command-center) — this site rebuilds on push.
 
-Last built: 2026-12-03T13:36:01.600Z
+Last built: 2026-12-03T13:37:07.981Z
 
 ## Start here
 
