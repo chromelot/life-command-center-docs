@@ -44,6 +44,8 @@ Field coverage stress (backups, call-ins, unassigned jobs) is **ops morning** wo
 
 ### Knack hiring app (read-only)
 
+Knack stays the weekly-ops source until that pull is pointed at Turbo Gear. The product pipeline is [tg-hiring.md](../../systems/tg-hiring.md).
+
 Separate app from main CL Knack (`KNACK_HIRING_*` in `n8n/.secrets.local`):
 
 | Object | Use |

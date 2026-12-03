@@ -209,6 +209,8 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 
 ### knack-hiring — Chrome Lot hiring pipeline
 
+Read-only. The live pipeline is Turbo Gear Hiring → [tg-hiring.md](tg-hiring.md). Do not write Knack from here.
+
 - **Path**: `mcp/knack-hiring/` in workspace (local Node MCP; shares `mcp/knack-lib/`)
 - **App ID**: `62a5c6a56f0bab001e15a42c`
 - **Tools**: same 15-tool surface as `knack-assets` with `knack_hiring_*` prefix (status, CRUD, search, view CRUD, raw_request)
