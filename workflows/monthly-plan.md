@@ -386,16 +386,16 @@ WELLNESS -- INTRA-MONTH TRAJECTORY
 | Energy Rating     |      |      |      |      |      |         |       |
 | Strength Sessions |      |      |      |      |      |         |       |
 | Small Talk Count  |      |      |      |      |      |         |       |
-| Spirit Minutes    |      |      |      |      |      |         |       |
-| Meditation Minutes |     |      |      |      |      |         |       |
-| Reading Minutes   |      |      |      |      |      |         |       |
+| Office hours      |      |      |      |      |      |         |       |
+| Gym hours         |      |      |      |      |      |         |       |
+| Bike rides        |      |      |      |      |      |         |       |
 | Deep Work Minutes |      |      |      |      |      |         |       |
 | Journal Count     |      |      |      |      |      |         |       |
 ```
 
 "Last Mo" column comes from the previous Monthly Plan Log entry. "Trend" shows the % delta and direction.
 
-**Spirit breakdown:** `Spirit Minutes` per week from Weekly Meeting Log. `Meditation Minutes` and `Reading Minutes` — sum **Time Punches** (`Category = Spirit` or `Reading`) for each review week, or aggregate from `output/weekly-habits-*.md` TABLE 1.2-B-spirit when those weekly pulls exist.
+**Do not present spirit minutes or reading minutes.** Those trackers are retired. Place hours (home, Plano, Allen, Frisco, gym, elsewhere) come from location check-ins for the review month. Bike rides come from watch workouts (`Bike` / `hcbike`) — count, minutes, and miles when a GPS distance is stored.
 
 **Flag any metric where:**
 - 3+ consecutive weeks of decline within the month
@@ -899,7 +899,7 @@ Store in session state (`monthly_cl_health`, `monthly_tg_health`) for Phase 12 c
    - Meeting Date = today (or session date), Month relation = **planning month**
    - Name = `Monthly Plan for [Planning Month YYYY]`
    - Wellness scores (PHQ-2, GAD-2, Energy -- from **review month** Weekly Meeting Log averages)
-   - Habit KPIs for **review month** (Strength/Cardio Sessions, Small Talk Count, Spirit/Deep Work/Ops/Field Work Minutes, Journal Count -- summed from Weekly Meeting Log entries in review month)
+   - Habit KPIs for **review month** (Strength/Cardio Sessions, Small Talk Count, Deep Work/Ops/Field Work Minutes, Journal Count, place hours, bike rides). Do not log Spirit Minutes or Reading Minutes.
    - Activity KPIs (Aaron Activities, Lexie Activities, Tristen Activities, Ran Activities, Total Activities -- summed from **review month** Weekly Meeting Log entries)
    - **Body composition** (from Phase 2): Weight Avg, Body Fat Avg, Lean Mass Avg (**review month** means from `health_get_summary` daily slice), plus Weight Delta, Body Fat Delta, Lean Mass Delta (review-month avg minus prior-month avg, signed). Omit any field where the underlying data is null.
    - **Watch metrics** (from Phase 2): Sleep Avg, Heart Rate Avg, Resting HR Avg, HRV Avg, Steps Avg (**review month** means from `health_get_summary` daily slice) plus Sleep Delta, Heart Rate Delta, Resting HR Delta, HRV Delta, Steps Delta (review-month avg minus prior-month avg, signed). Also Workout Active Minutes (**review month** total in minutes). Omit any field where the underlying data is null.

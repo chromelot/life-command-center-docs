@@ -278,8 +278,8 @@ Also run `weekly-habit-summary.mjs` (logged/unlogged accomplishments). Todoist M
 4. **Habit source DBs** (past 7 days — habit summary script is canonical; MCP only if script missing):
    - Workouts: **D1** `workouts` domain (via `weekly-habit-summary.mjs` — not Notion)
    - Small Talk (`121f40c2-487b-802d`): query all, count entries
-   - Spirit — `weekly-habit-summary` § Spirit (retired Notion Spirit DB and **Time Punches** are historical only — **do not** use Time Punches to score dev, ops, office hours, or gym visits)
-   - Journal (`99c9e393-812f-4d73`): query all, count entries
+   - Journal (`99c9e393-812f-4d73`): query all, count entries. Spirit minutes and reading minutes are retired — do not pull or present them.
+   - Location — `GET /api/place-time?week=<reviewSunday>` (home, Plano, Allen, Frisco, gym, elsewhere). Bike rides — D1 `workouts` with id `hcbike…` or name starting `Bike`.
    - *Legacy per-bucket DBs (Business Development, CL Ops, Field Work, Admin, Reading) are retired — do not query.*
 5. **Values context** — `node scripts/weekly-values-context.mjs --ledger <path>` → `output/weekly-values-context-YYYY-MM-DD.md`. Merges prior **closed** week Weekly Meeting Log health selects with Values DB time targets. Excludes current session log via `--ledger`.
 6. **Google Calendar**: Next week's events (capacity notes for Phase 2 — not a dev/ops score)
@@ -425,15 +425,11 @@ Copy tables **verbatim** from the feelings file and habit/health scripts — fil
 
 | Metric | Last Week | 4-wk trend | → Notion field |
 |--------|-----------|------------|----------------|
-| Spirit Minutes | from `weekly-habits-*.md` TABLE 1.2-B-spirit | from wellness file | `Spirit Minutes` |
-| Meditation Minutes | from `weekly-habits-*.md` TABLE 1.2-B-spirit | — | (in summary) |
-| **Reading Minutes** | from `weekly-habits-*.md` TABLE 1.2-B-spirit (`Category = Reading` time punches) | — | (in summary) |
 | Journal Count | from `weekly-habits-*.md` | from wellness file | `Journal Count` |
 | Morning Journal days | from `weekly-habits-*.md` TABLE 1.2-B-mj (Journal DB entry exists) | — | (in summary) |
 | Affirmations | from `weekly-habits-*.md` TABLE 1.2-B-mj (`Affirmations done` to_do in journal page — separate from journal completion) | — | (in summary) |
-| Quick Reading | from `weekly-habits-*.md` TABLE 1.2-B-mj (`Quick reading session done` to_do in journal page — separate from journal completion) | — | (in summary) |
 
-**Table 1.2-B-spirit — Spirit practice aggregate** *(copy from `weekly-habits-*.md` section `TABLE 1.2-B-spirit`)*
+Spirit minutes, meditation minutes, and reading minutes are **retired**. Do not present them. Do not copy `TABLE 1.2-B-spirit`.
 
 **Table 1.2-B-mj — Morning journal aggregate** *(copy from `weekly-habits-*.md` section `TABLE 1.2-B-mj`)*
 
@@ -443,7 +439,6 @@ Copy tables **verbatim** from the feelings file and habit/health scripts — fil
 
 | Metric | Mon M/D | Tue M/D | Wed M/D | Thu M/D | Fri M/D | Sat M/D | Sun M/D |
 |--------|---------|---------|---------|---------|---------|---------|---------|
-| Spirit min | | | | | | | |
 | Journal | | | | | | | |
 
 **Table 1.2-C-mood — Mood by day** *(copy from `weekly-journal-feelings-*.md` section `TABLE 1.2-C-mood`)*
@@ -539,6 +534,8 @@ Append mind row to `Intentions Review` on the Weekly Meeting Log. Sync Notion, t
 |--------|-----------|------------|----------------|
 | Strength Sessions | | | `Strength Sessions` |
 | Cardio Sessions | | | `Cardio Sessions` |
+| Bike rides | count, minutes, and miles when the ride has a GPS distance — D1 `workouts` named `Bike` / id `hcbike…` | — | (review only) |
+| Gym time on site | hours at the gym from location check-ins | — | (review only) |
 | Weight Avg (lbs) | | | `Weight Avg` |
 | Body Fat Avg (%) | | | `Body Fat Avg` |
 | Lean Mass Avg (lbs) | | | `Lean Mass Avg` |
@@ -683,6 +680,7 @@ No print-section slug — skip the preview here and `advance --step 1.3b` → `1
 | Topic | Evidence | Met? |
 |-------|----------|------|
 | Time blocks honored | | ✓ / ~ / ✗ |
+| Where time went | hours at home, Plano, Allen, Frisco, gym, elsewhere from location check-ins | ✓ / ~ / ✗ |
 | Leave house early | | ✓ / ~ / ✗ |
 | Stay on job | | ✓ / ~ / ✗ |
 | Shutdown from work | | ✓ / ~ / ✗ |
@@ -1018,7 +1016,7 @@ Set `in_repair` on exactly one `Personal` register row (`personalRepairDomainId`
 
 | Group | Required Notion fields |
 |-------|------------------------|
-| Last-week KPIs | `Strength Sessions`, `Cardio Sessions`, `Spirit Minutes`, `Journal Count`, `Weight Avg`, `Body Fat Avg`, `Lean Mass Avg`, `Sleep Avg`, `Sleep Nights Tracked`, `Wake Time Std Dev Min`, `Bedtime Std Dev Min`, `Sleep Schedule Rating`, `Steps Avg`, `Workout Active Minutes` |
+| Last-week KPIs | `Strength Sessions`, `Cardio Sessions`, `Journal Count`, `Weight Avg`, `Body Fat Avg`, `Lean Mass Avg`, `Sleep Avg`, `Sleep Nights Tracked`, `Wake Time Std Dev Min`, `Bedtime Std Dev Min`, `Sleep Schedule Rating`, `Steps Avg`, `Workout Active Minutes`. Do not require Spirit Minutes or Reading Minutes. |
 | Week theme | `Week Intentions` — 1–3 sentence summary of the week's overarching theme (written/confirmed in Phase 4) |
 | 1.2 | `Intentions Review` (mind row), `Mind Health`, `Mind Intentions`, `Mood Valence`, `Mood Negative %`, `Journal Feelings Summary`, `Mood Distress Flag`, `Energy Rating`, `Screening Escalation`; PHQ/GAD only if `Screening Escalation` = true |
 | 1.3–1.4 | `Fitness/Sleep Health`, `Fitness/Sleep Intentions`, `Schedule Intentions`, `Schedule Review`, `Strength Target`, `Cardio Target`, `Calorie Target`, `Weight Goal Direction`, `Calorie Rationale`, `Sleep Target Hours`, `Target Wake Time`, `Behavioral Adjustments` |
