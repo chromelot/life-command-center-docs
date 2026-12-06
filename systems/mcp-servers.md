@@ -188,15 +188,16 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 - **Deploy**: `node scripts/deploy-tg-chatgpt.mjs`
 - **ChatGPT**: Plugins → Add custom MCP server → the URL ending in `/mcp` → OAuth. Keep it personal. Do not publish it to the app directory.
 
-### zpt-chatgpt — Aaron's life log for ChatGPT
+### zpt-chatgpt — Aaron's life log for ChatGPT and Claude
 
 - **Path**: `mcp/zpt-chatgpt/`
-- **Role**: Read-only Zero Pit Stop life log for Aaron's personal ChatGPT plugin. Journal, habits, health, blood pressure, food, workouts, strength sets, skin, measurements, labs, teeth whitening, small talk, morning routine, evening stack, and the supplement, product, and procedure lists. Taxes, team, bookkeeping, CRM, and dev work are not included. No create, update, or delete.
-- **Sign-in**: OAuth passphrase in `secrets/zpt-chatgpt.json` (`loginPassphrase`). Worker secrets: `ZPT_INGEST_TOKEN`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`. The ingest token is the existing `MEDIA_INGEST_TOKEN`. The Worker only sends GET.
-- **Tools**: `search`, `fetch`, `list_objects`, `describe_object`, `query_records`
+- **Role**: Read-only Zero Pit Stop life log for Aaron's personal ChatGPT and Claude connectors. Journal, habits, health, blood pressure, food, workouts, strength sets, skin, measurements, labs, teeth whitening, small talk, morning routine, evening stack, the supplement, product, and procedure lists, values (`affirmation_groups` picture of success / why / how), goals, and weekly/monthly/quarterly/annual plan logs (`meeting_logs`). The D1 `values` domain is not exposed (stale binary health rating). Taxes, team, bookkeeping, CRM, and dev work are not included. No create, update, or delete.
+- **Sign-in**: OAuth passphrase in `secrets/zpt-chatgpt.json` (`loginPassphrase`). ChatGPT and Claude only: each client must use its own redirect (`chatgpt.com/connector_platform_oauth_redirect`, `claude.ai|claude.com/api/mcp/auth_callback`). Claude can register via `/oauth/register` (static client `zpt-claude`) or its client metadata URL. Worker secrets: `ZPT_INGEST_TOKEN`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`. The ingest token is the existing `MEDIA_INGEST_TOKEN`. The Worker only sends GET.
+- **Tools**: `values_and_goals` (values in his words, active goals, latest plan of each kind with health ratings and intentions), `search`, `fetch`, `list_objects`, `describe_object`, `query_records`
 - **Dates**: America/Chicago. A query with no dates uses the last 30 days. Search uses the last 45 days. The daily pill check-off that is logged is habit `supplements`. Habit `medication` is a separate series and is often empty, so an empty result is not missed doses. A skipped habit is not a miss.
 - **Deploy**: `node scripts/deploy-zpt-chatgpt.mjs`
 - **ChatGPT**: Plugins → Add custom MCP server → the URL ending in `/mcp` → OAuth. Aaron only. Keep it personal. Do not publish it to the app directory.
+- **Claude**: Settings → Connectors → Add custom connector → the same `/mcp` URL, advanced OAuth fields empty → passphrase on the sign-in page.
 
 ### knack-assets — Chrome Lot asset / equipment tracking
 
