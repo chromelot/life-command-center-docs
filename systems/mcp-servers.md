@@ -199,6 +199,14 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 - **ChatGPT**: Plugins → Add custom MCP server → the URL ending in `/mcp` → OAuth. Aaron only. Keep it personal. Do not publish it to the app directory.
 - **Claude**: Settings → Connectors → Add custom connector → the same `/mcp` URL, advanced OAuth fields empty → passphrase on the sign-in page.
 
+### zpt-plan — plan queue for Claude
+
+- **Path**: `mcp/zpt-plan/`
+- **Role**: A separate connector from the life log. Reads GitHub `main` (`search_repo`, `read_file` under `context/`, dashboard source, and `.cursor/rules/`) and lists open ZPT execution plans (`open_plans`). The only write is `queue_plan`: it checks the plan shape, commits `context/work/<area>/<slug>-plan.md` on `main`, and creates the ZPT execution-plan project and one task per step. It returns `Run plan <file>`. It cannot edit the app, mark steps done, read secrets, or start an agent.
+- **Sign-in**: OAuth passphrase in `secrets/zpt-plan.json` (`loginPassphrase`). Claude only in practice; the same ChatGPT/Claude redirect rules as the life connector. Worker secrets: `GITHUB_TOKEN` (the repo PAT), `DEV_REPORT_TOKEN` (ZPT owner session for the plan write), `LOGIN_PASSPHRASE`, `TOKEN_SECRET`.
+- **Deploy**: `node scripts/deploy-zpt-plan.mjs`. `--queue-smoke` submits one tiny plan and removes it.
+- **Claude**: a different Project from the life log. Settings → Connectors → the `mcpUrl`. Project prompt is in `mcp/zpt-plan/README.md`. Paste the run line into a fresh Grok chat. That chat executes.
+
 ### knack-assets — Chrome Lot asset / equipment tracking
 
 - **Path**: `mcp/knack-assets/` in workspace (local Node MCP)
