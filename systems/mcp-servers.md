@@ -168,15 +168,16 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 - **Role**: Customers, jobs, photographers, invoices. Being replaced by Turbo Gear.
 - **Field reference**: → [knack-fields.md](knack-fields.md)
 
-### knack-chatgpt — personal ChatGPT connector
+### knack-chatgpt — Knack for ChatGPT and Claude
 
 - **Path**: `mcp/knack-chatgpt/`
 - **URL**: `https://knack-chatgpt.aaron-4ad.workers.dev/mcp`
-- **Role**: Read-only Knack for a private ChatGPT plugin. Same app as `knack`. No create, update, or delete.
-- **Sign-in**: OAuth passphrase in `secrets/knack-chatgpt.json` (`loginPassphrase`). Worker secrets: `KNACK_APP_ID`, `KNACK_API_KEY`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`.
+- **Role**: Read-only Knack for a private ChatGPT plugin and for Claude. Same app as `knack`. Records are labeled with field names. No create, update, or delete.
+- **Sign-in**: OAuth passphrase in `secrets/knack-chatgpt.json` (`loginPassphrase`). ChatGPT and Claude only: each client must use its own redirect (`chatgpt.com/connector_platform_oauth_redirect`, `claude.ai|claude.com/api/mcp/auth_callback`). Claude can register via `/oauth/register` (static client `knack-claude`) or its client metadata URL. Worker secrets: `KNACK_APP_ID`, `KNACK_API_KEY`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`.
 - **Tools**: `search`, `fetch`, `list_objects`, `describe_object`, `query_records`
 - **Deploy**: `node scripts/deploy-knack-chatgpt.mjs`
 - **ChatGPT**: Plugins → Add custom MCP server → that URL → OAuth. Keep it personal. Do not publish it to the app directory. Lynn and Lexie use the same URL and the passphrase in `secrets/knack-chatgpt.json`.
+- **Claude**: Settings → Connectors → Add custom connector → the same `/mcp` URL, advanced OAuth fields empty → the same passphrase.
 
 ### tg-chatgpt — Chrome Lot Turbo Gear for ChatGPT
 
