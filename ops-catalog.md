@@ -174,25 +174,25 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **105 issue(s)** across 278 context files.
+⚠ **108 issue(s)** across 278 context files.
 
-### stale (34)
-- `context/README.md` — 221d old (threshold 180d)
-- `context/archive/gmail-spam-filter-guide.md` — 221d old (threshold 180d)
-- `context/archive/knack-migration-status.md` — 221d old (threshold 180d)
-- `context/archive/teams-chats.md` — 221d old (threshold 180d)
-- `context/family/index.md` — 221d old (threshold 180d)
-- `context/projects/plex-media-stack.md` — 193d old (threshold 180d)
-- `context/research/index.md` — 221d old (threshold 180d)
-- `context/research/llm-context-architecture.md` — 221d old (threshold 180d)
-- `context/self/admin.md` — 221d old (threshold 180d)
-- `context/self/current-priorities.md` — 18d old (threshold 14d)
-- `context/self/dating.md` — 188d old (threshold 180d)
-- `context/self/index.md` — 221d old (threshold 180d)
-- `context/self/social.md` — 221d old (threshold 180d)
-- `context/self/values.md` — 183d old (threshold 180d)
-- `context/skills/index.md` — 221d old (threshold 180d)
-- _…and 19 more_
+### stale (37)
+- `context/README.md` — 222d old (threshold 180d)
+- `context/archive/gmail-spam-filter-guide.md` — 222d old (threshold 180d)
+- `context/archive/knack-migration-status.md` — 222d old (threshold 180d)
+- `context/archive/teams-chats.md` — 222d old (threshold 180d)
+- `context/family/index.md` — 222d old (threshold 180d)
+- `context/projects/plex-media-stack.md` — 194d old (threshold 180d)
+- `context/research/index.md` — 222d old (threshold 180d)
+- `context/research/llm-context-architecture.md` — 222d old (threshold 180d)
+- `context/self/admin.md` — 222d old (threshold 180d)
+- `context/self/current-priorities.md` — 19d old (threshold 14d)
+- `context/self/dating.md` — 189d old (threshold 180d)
+- `context/self/index.md` — 222d old (threshold 180d)
+- `context/self/social.md` — 222d old (threshold 180d)
+- `context/self/values.md` — 184d old (threshold 180d)
+- `context/skills/index.md` — 222d old (threshold 180d)
+- _…and 22 more_
 
 ### missing-updated (6)
 - `context/archive/skills/execution-plan-author.md`
@@ -248,7 +248,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-06 17:36:48** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-06 18:39:46** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
