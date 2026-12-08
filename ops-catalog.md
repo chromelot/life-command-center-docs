@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **119 issue(s)** across 287 context files.
+⚠ **121 issue(s)** across 288 context files.
 
 ### stale (37)
 - `context/README.md` — 223d old (threshold 180d)
@@ -194,11 +194,12 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 223d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (11)
+### missing-updated (12)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
+- `context/work/systems/hub-shell-connector-plan.md`
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/turbo-gear/pilot-environment-and-promote-page-plan.md`
@@ -211,11 +212,12 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (11)
+### missing-tags (12)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
+- `context/work/systems/hub-shell-connector-plan.md`
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/turbo-gear/pilot-environment-and-promote-page-plan.md`
@@ -258,7 +260,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-08 14:43:02** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-08 15:03:14** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
