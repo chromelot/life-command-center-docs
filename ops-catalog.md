@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **139 issue(s)** across 298 context files.
+⚠ **141 issue(s)** across 299 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (21)
+### missing-updated (22)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -208,15 +208,15 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/zpt-plan-start-run-smoke-2-plan.md`
 - `context/work/systems/zpt-plan-start-run-smoke-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
+- `context/work/turbo-gear/hiring-onboarding-cutover-plan.md`
 - `context/work/turbo-gear/knack-gaps-ops-quality-plan.md`
-- `context/work/turbo-gear/knack-gaps-people-training-reports-plan.md`
-- _…and 6 more_
+- _…and 7 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (21)
+### missing-tags (22)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -230,9 +230,9 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/zpt-plan-start-run-smoke-2-plan.md`
 - `context/work/systems/zpt-plan-start-run-smoke-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
+- `context/work/turbo-gear/hiring-onboarding-cutover-plan.md`
 - `context/work/turbo-gear/knack-gaps-ops-quality-plan.md`
-- `context/work/turbo-gear/knack-gaps-people-training-reports-plan.md`
-- _…and 6 more_
+- _…and 7 more_
 
 ### missing-frontmatter (52)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-08 23:10:10** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-08 23:30:48** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
