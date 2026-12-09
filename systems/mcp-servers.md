@@ -337,7 +337,10 @@ Claude uses the remote connector below, and Cursor continues to use the local MC
 
 ### paperform-claude
 
-The Worker in `mcp/paperform-claude/` provides the full Paperform and Papersign API for Claude and ChatGPT, including writes. Deploy from the repo root with `node scripts/deploy-paperform-claude.mjs`.
+The Worker in `mcp/paperform-claude/` provides the full Paperform and Papersign API for Claude and ChatGPT, including writes.
+
+- **URL**: `https://paperform-claude.aaron-4ad.workers.dev/mcp`
+- **Deploy**: `node scripts/deploy-paperform-claude.mjs`
 
 Worker secrets are `PAPERFORM_API_TOKEN`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`, and optionally `PAPERFORM_API_BASE`. The deploy script saves the sign-in details in `secrets/paperform-claude.json`.
 
