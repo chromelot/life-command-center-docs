@@ -32,7 +32,7 @@ Inventory of every MCP server configured in this workspace, plus how to choose b
 | Create / read FigJam flowcharts (shapes, connectors) | `TalkToFigma` (lcc-hub + Figma Desktop open) |
 | Custody calendar / Matthew OFW events / co-parent messages (read-only) | `ofw` |
 | QuickBooks Online — P&L, accounts, admin snapshot, read-only query, categorize purchase (write needs approval) | `qbo` |
-| Run a command or read a file on `lcc-hub` or `tg-hub` from Claude | `hub-shell` (Claude custom connector, `tg-hub` pending Funnel) |
+| Run a command or read a file on `lcc-hub` or `tg-hub` from Claude | `hub-shell` (Claude custom connector) |
 
 ## Servers
 
@@ -215,7 +215,7 @@ Hub Shell is a [Claude custom connector](hub-shell.md) for PowerShell and file a
 
 - **Tools.** Every tool requires `host` set to `lcc-hub` or `tg-hub`. `list_dir`, `read_file`, `job_status`, and `job_output` are read-only (`readOnlyHint`). `run_command`, `write_file`, `start_job`, and `stop_job` require Claude approval.
 - **Sign-in.** In Claude, go to Settings → Connectors → Add custom connector and enter `https://hub-shell.aaron-4ad.workers.dev/mcp` (`mcpUrl`). Leave the advanced OAuth fields empty and enter `loginPassphrase` at sign-in, as with `zpt-plan`. The passphrase, OAuth signing secret, and hub bearer tokens live in gitignored `secrets/hub-shell.json`.
-- **Host reachability.** The Worker reaches `lcc-hub` at `https://lcc-hub-shell.zeropitstop.com` via the `audiobookshelf` tunnel to `127.0.0.1:8794`. Cloudflare Access is off after the service-token API returned forbidden. The local service still requires its host bearer token. The `tg-hub` service is installed on `127.0.0.1:8794` and holds only `tgHubBearerToken`. Tailscale Funnel is disabled on the tailnet, so the Worker cannot reach `tg-hub` yet.
+- **Host reachability.** The Worker reaches `lcc-hub` at `https://lcc-hub-shell.zeropitstop.com` via the `audiobookshelf` tunnel to `127.0.0.1:8794`. Cloudflare Access is off after the service-token API returned forbidden. The local service still requires its host bearer token. The `tg-hub` service is installed on `127.0.0.1:8794` and holds only `tgHubBearerToken`. Tailscale Funnel serves it at `https://tg-hub.taila32703.ts.net/`. The Worker reaches that origin as `TG_HUB_ORIGIN`.
 - **Deploy.** Run `node scripts/deploy-hub-shell.mjs`.
 - **Rotate credentials.** Generate a new `lccHubBearerToken` or `tgHubBearerToken` in `secrets/hub-shell.json`, put only that host’s token on the host, redeploy the Worker so `LCC_HUB_BEARER_TOKEN` or `TG_HUB_BEARER_TOKEN` matches, and restart that host’s scheduled task (`LCC-HubShell` or `TG-HubShell`). To rotate the login passphrase or OAuth signing secret, update `loginPassphrase` or `tokenSecret` in the same file and redeploy to update `LOGIN_PASSPHRASE` or `TOKEN_SECRET`.
 
@@ -228,6 +228,17 @@ Hub Shell is a [Claude custom connector](hub-shell.md) for PowerShell and file a
 - **Setup**: `cd mcp/knack-assets && npm install && npm test` → register in `.cursor/mcp.json` → reload MCP
 - **App map + remote-session access**: → [knack-assets.md](knack-assets.md)
 
+Claude can read these records through the [knack-assets-claude remote connector](#knack-assets-claude).
+
+### knack-assets-claude
+
+The read-only Worker in `mcp/knack-assets-claude/` lets Claude read records from the Chrome Lot equipment tracker. Password and credential fields are omitted.
+
+- Deploy from the repository root with `node scripts/deploy-knack-assets-claude.mjs`.
+- The deploy script maps the app credentials in `secrets/knack-assets.env` to Worker secrets `KNACK_APP_ID` and `KNACK_API_KEY`. It also sets `LOGIN_PASSPHRASE` and `TOKEN_SECRET`.
+- In Claude, open Settings → Connectors → Add custom connector. Enter `Knack Assets` and the `mcpUrl` ending in `/mcp` from `secrets/knack-assets-claude.json`. Leave advanced OAuth settings empty, connect, and sign in with `loginPassphrase` from that file.
+- Use `list_objects` and `describe_object` for schema. Use `search`, `query_records`, and `fetch` for records.
+
 ### knack-hiring — Chrome Lot hiring pipeline
 
 Read-only. The live pipeline is Turbo Gear Hiring → [tg-hiring.md](tg-hiring.md). Do not write Knack from here.
@@ -236,6 +247,17 @@ Read-only. The live pipeline is Turbo Gear Hiring → [tg-hiring.md](tg-hiring.m
 - **App ID**: `62a5c6a56f0bab001e15a42c`
 - **Tools**: same 15-tool surface as `knack-assets` with `knack_hiring_*` prefix (status, CRUD, search, view CRUD, raw_request)
 - **Setup**: `cd mcp/knack-hiring && npm install && npm test` → reload MCP
+
+Claude can read these records through the [knack-hiring-claude remote connector](#knack-hiring-claude).
+
+### knack-hiring-claude
+
+The read-only Worker in `mcp/knack-hiring-claude/` lets Claude read records from the Chrome Lot hiring pipeline. Password and credential fields are omitted.
+
+- Deploy from the repository root with `node scripts/deploy-knack-hiring-claude.mjs`.
+- The deploy script maps the app credentials in `secrets/knack-hiring.env` to Worker secrets `KNACK_APP_ID` and `KNACK_API_KEY`. It also sets `LOGIN_PASSPHRASE` and `TOKEN_SECRET`.
+- In Claude, open Settings → Connectors → Add custom connector. Enter `Knack Hiring` and the `mcpUrl` ending in `/mcp` from `secrets/knack-hiring-claude.json`. Leave advanced OAuth settings empty, connect, and sign in with `loginPassphrase` from that file.
+- Use `list_objects` and `describe_object` for schema. Use `search`, `query_records`, and `fetch` for records.
 
 ### teams — Microsoft Teams + CL Bot
 
