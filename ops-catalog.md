@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **127 issue(s)** across 292 context files.
+⚠ **129 issue(s)** across 293 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (15)
+### missing-updated (16)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -204,18 +204,19 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
+- `context/work/turbo-gear/knack-gaps-ops-quality-plan.md`
 - `context/work/turbo-gear/knack-gaps-pilot-fundamentals-plan.md`
 - `context/work/turbo-gear/pilot-environment-and-promote-page-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 - `context/work/turbo-gear/tg-design-live-session-fixes-plan.md`
 - `context/work/turbo-gear/tg-design-session-connector-plan.md`
-- `context/work/turbo-gear/tg-design-session-two-copies-plan.md`
+- _…and 1 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (15)
+### missing-tags (16)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -225,12 +226,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
+- `context/work/turbo-gear/knack-gaps-ops-quality-plan.md`
 - `context/work/turbo-gear/knack-gaps-pilot-fundamentals-plan.md`
 - `context/work/turbo-gear/pilot-environment-and-promote-page-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 - `context/work/turbo-gear/tg-design-live-session-fixes-plan.md`
 - `context/work/turbo-gear/tg-design-session-connector-plan.md`
-- `context/work/turbo-gear/tg-design-session-two-copies-plan.md`
+- _…and 1 more_
 
 ### missing-frontmatter (52)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -266,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-08 18:36:17** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-08 18:37:31** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
