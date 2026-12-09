@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **143 issue(s)** across 300 context files.
+⚠ **145 issue(s)** across 301 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (23)
+### missing-updated (24)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -210,13 +210,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/turbo-gear/crm-pipedrive-assets-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
 - `context/work/turbo-gear/hiring-onboarding-cutover-plan.md`
-- _…and 8 more_
+- _…and 9 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (23)
+### missing-tags (24)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -232,7 +232,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/turbo-gear/crm-pipedrive-assets-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
 - `context/work/turbo-gear/hiring-onboarding-cutover-plan.md`
-- _…and 8 more_
+- _…and 9 more_
 
 ### missing-frontmatter (52)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-08 23:31:55** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-08 23:32:57** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
