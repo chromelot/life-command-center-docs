@@ -234,6 +234,8 @@ Claude can read these records through the [knack-assets-claude remote connector]
 
 The read-only Worker in `mcp/knack-assets-claude/` lets Claude read records from the Chrome Lot equipment tracker. Password and credential fields are omitted.
 
+- **URL**: `https://knack-assets-claude.aaron-4ad.workers.dev/mcp`
+
 - Deploy from the repository root with `node scripts/deploy-knack-assets-claude.mjs`.
 - The deploy script maps the app credentials in `secrets/knack-assets.env` to Worker secrets `KNACK_APP_ID` and `KNACK_API_KEY`. It also sets `LOGIN_PASSPHRASE` and `TOKEN_SECRET`.
 - In Claude, open Settings → Connectors → Add custom connector. Enter `Knack Assets` and the `mcpUrl` ending in `/mcp` from `secrets/knack-assets-claude.json`. Leave advanced OAuth settings empty, connect, and sign in with `loginPassphrase` from that file.
@@ -253,6 +255,8 @@ Claude can read these records through the [knack-hiring-claude remote connector]
 ### knack-hiring-claude
 
 The read-only Worker in `mcp/knack-hiring-claude/` lets Claude read records from the Chrome Lot hiring pipeline. Password and credential fields are omitted.
+
+- **URL**: `https://knack-hiring-claude.aaron-4ad.workers.dev/mcp`
 
 - Deploy from the repository root with `node scripts/deploy-knack-hiring-claude.mjs`.
 - The deploy script maps the app credentials in `secrets/knack-hiring.env` to Worker secrets `KNACK_APP_ID` and `KNACK_API_KEY`. It also sets `LOGIN_PASSPHRASE` and `TOKEN_SECRET`.
