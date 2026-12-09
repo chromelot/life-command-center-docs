@@ -201,13 +201,13 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 - **ChatGPT**: Plugins → Add custom MCP server → the URL ending in `/mcp` → OAuth. Aaron only. Keep it personal. Do not publish it to the app directory.
 - **Claude**: Settings → Connectors → Add custom connector → the same `/mcp` URL, advanced OAuth fields empty → passphrase on the sign-in page.
 
-### zpt-plan — plan queue for Claude
+### zpt-plan — ZPT planning and work management for Claude
 
 - **Path**: `mcp/zpt-plan/`
-- **Role**: A separate connector from the life log. Reads GitHub `main` for Life Command Center (`lcc`: context, rules, skills, dashboard, scripts) and the three Turbo Gear repos (`fe` app, `api`, `hub` work hub). `planner_guide` is the routing card. `list_dir`, `search_repo`, and `read_file` are the code read. `open_pulls` lists in-flight Turbo Gear pull requests. `open_plans` lists open ZPT execution plans. The only write is `queue_plan`: it checks the plan shape, commits `context/work/<area>/<slug>-plan.md` on Life Command Center `main`, and creates the ZPT execution-plan project and one task per step. It returns `Run plan <file>`. It cannot edit the apps, mark steps done, read secrets or `.env`, or start an agent. It sees committed `main`, not local worktrees.
-- **Sign-in**: OAuth passphrase in `secrets/zpt-plan.json` (`loginPassphrase`). Claude only in practice; the same ChatGPT/Claude redirect rules as the life connector. Worker secrets: `GITHUB_TOKEN` (the repo PAT), `DEV_REPORT_TOKEN` (ZPT owner session for the plan write), `LOGIN_PASSPHRASE`, `TOKEN_SECRET`.
-- **Deploy**: `node scripts/deploy-zpt-plan.mjs`. `--queue-smoke` submits one tiny plan and removes it.
-- **Claude**: a different Project from the life log. Settings → Connectors → the `mcpUrl`. Project prompt is in `mcp/zpt-plan/README.md`. Paste the run line into a fresh Grok chat. That chat executes.
+- **Role** — Plan and manage work in ZPT. Call `planner_guide` for the full tool list. The connector reads committed GitHub `main` for Life Command Center (`lcc`) and the Turbo Gear app (`fe`), API (`api`), and work hub (`hub`). `queue_plan` validates and commits the plan and creates one ZPT task per step. Claude can edit or delete plans, tick steps with evidence, finish or cancel plans, and create, update, reorder, complete, or delete ZPT projects and tasks. `zpt_api_map` and `zpt_call` cover other ZPT reads and writes. The connector also offers ZPT change and pilot actions.
+- **Sign-in** — The OAuth passphrase is stored as `loginPassphrase` in `secrets/zpt-plan.json`. The same ChatGPT and Claude redirect rules apply as for the life-log connector. Worker settings include `GITHUB_TOKEN`, `DEV_REPORT_TOKEN`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`, `LCC_HUB_ORIGIN`, and `LCC_HUB_BEARER_TOKEN`.
+- **Deploy** — Run `node scripts/deploy-zpt-plan.mjs`. With `--queue-smoke`, it queues a temporary plan, reads its tasks and status, cancels it, and removes its file and project.
+- **Claude** — Connect using the `mcpUrl` in Settings → Connectors. Use a separate Project from the life log and the prompt in `mcp/zpt-plan/README.md`. Claude can use `start_run` to launch the local Cursor coordinator when Aaron asks, then check, reply to, or stop that job.
 
 ### hub-shell — PowerShell and file access for Claude
 
