@@ -177,21 +177,21 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ⚠ **125 issue(s)** across 291 context files.
 
 ### stale (37)
-- `context/README.md` — 223d old (threshold 180d)
-- `context/archive/gmail-spam-filter-guide.md` — 223d old (threshold 180d)
-- `context/archive/knack-migration-status.md` — 223d old (threshold 180d)
-- `context/archive/teams-chats.md` — 223d old (threshold 180d)
-- `context/family/index.md` — 223d old (threshold 180d)
-- `context/projects/plex-media-stack.md` — 195d old (threshold 180d)
-- `context/research/index.md` — 223d old (threshold 180d)
-- `context/research/llm-context-architecture.md` — 223d old (threshold 180d)
-- `context/self/admin.md` — 223d old (threshold 180d)
-- `context/self/current-priorities.md` — 20d old (threshold 14d)
-- `context/self/dating.md` — 190d old (threshold 180d)
-- `context/self/index.md` — 223d old (threshold 180d)
-- `context/self/social.md` — 223d old (threshold 180d)
-- `context/self/values.md` — 185d old (threshold 180d)
-- `context/skills/index.md` — 223d old (threshold 180d)
+- `context/README.md` — 224d old (threshold 180d)
+- `context/archive/gmail-spam-filter-guide.md` — 224d old (threshold 180d)
+- `context/archive/knack-migration-status.md` — 224d old (threshold 180d)
+- `context/archive/teams-chats.md` — 224d old (threshold 180d)
+- `context/family/index.md` — 224d old (threshold 180d)
+- `context/projects/plex-media-stack.md` — 196d old (threshold 180d)
+- `context/research/index.md` — 224d old (threshold 180d)
+- `context/research/llm-context-architecture.md` — 224d old (threshold 180d)
+- `context/self/admin.md` — 224d old (threshold 180d)
+- `context/self/current-priorities.md` — 21d old (threshold 14d)
+- `context/self/dating.md` — 191d old (threshold 180d)
+- `context/self/index.md` — 224d old (threshold 180d)
+- `context/self/social.md` — 224d old (threshold 180d)
+- `context/self/values.md` — 186d old (threshold 180d)
+- `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
 ### missing-updated (14)
@@ -264,7 +264,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-08 16:37:56** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-08 18:09:48** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also

@@ -323,6 +323,8 @@ Paperform is being replaced by Turbo Gear forms (`systems/tg-forms.md`). Use thi
 
 ### paperform — forms, submissions, e-sign (Paperform + Papersign API)
 
+Claude uses the remote connector below, and Cursor continues to use the local MCP.
+
 - **Location**: `mcp/paperform/` in workspace (local Node MCP, live Paperform API)
 - **Registered as**: `paperform` in `.cursor/mcp.json`
 - **Auth**: `secrets/paperform.env` via `PAPERFORM_ENV_FILE` — API key from Paperform account settings
@@ -332,6 +334,30 @@ Paperform is being replaced by Turbo Gear forms (`systems/tg-forms.md`). Use thi
 - **Setup docs**: `mcp/paperform/README.md` — copy `mcp/paperform/paperform.env.example` → `secrets/paperform.env`
 - **Smoke test**: `cd mcp/paperform && node test-paperform.mjs`
 - **Production writes** (delete submission, update form, webhooks, etc.): require explicit Aaron approval in Cursor sessions
+
+### paperform-claude
+
+The Worker in `mcp/paperform-claude/` provides the full Paperform and Papersign API for Claude and ChatGPT, including writes. Deploy from the repo root with `node scripts/deploy-paperform-claude.mjs`.
+
+Worker secrets are `PAPERFORM_API_TOKEN`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`, and optionally `PAPERFORM_API_BASE`. The deploy script saves the sign-in details in `secrets/paperform-claude.json`.
+
+In Claude, go to Settings → Connectors → Add custom connector, name it **Paperform**, and paste `mcpUrl` from the sign-in file. Leave advanced OAuth empty and enter `loginPassphrase` when prompted. In ChatGPT, use Plugins → Add custom MCP server and choose OAuth with the same URL and passphrase. Keep it personal and do not publish it.
+
+| Tools | Names |
+|---|---|
+| Connection and API reference | `paperform_status`, `paperform_guide` |
+| Forms | `paperform_forms_read`, `paperform_forms_write` |
+| Fields | `paperform_fields_read`, `paperform_fields_write` |
+| Submissions | `paperform_submissions_read`, `paperform_submissions_write` |
+| Partials | `paperform_partials_read`, `paperform_partials_write` |
+| Products | `paperform_products_read`, `paperform_products_write` |
+| Coupons | `paperform_coupons_read`, `paperform_coupons_write` |
+| Webhooks | `paperform_webhooks_read`, `paperform_webhooks_write` |
+| Spaces | `paperform_spaces_read`, `paperform_spaces_write` |
+| Translations | `paperform_translations_read`, `paperform_translations_write` |
+| Papersign | `paperform_papersign_read`, `paperform_papersign_write` |
+| File URL signing | `paperform_files` |
+| Raw API access | `paperform_request` |
 
 ### neptune-printer — Elegoo Neptune 4 Pro (Moonraker / Klipper)
 
