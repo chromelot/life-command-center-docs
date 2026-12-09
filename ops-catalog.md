@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **177 issue(s)** across 319 context files.
+⚠ **179 issue(s)** across 320 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,12 +194,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (38)
+### missing-updated (39)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/self/morning-lockout-1-zpt-core-plan.md`
 - `context/work/self/morning-lockout-2-android-plan.md`
 - `context/work/self/morning-lockout-3-windows-plan.md`
+- `context/work/systems/claude-cockpit-needs-cards-orchestrator-plan.md`
 - `context/work/systems/claude-code-builder-plan.md`
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -209,19 +210,19 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
-- `context/work/systems/plans-run-start-to-finish-plan.md`
-- _…and 23 more_
+- _…and 24 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (38)
+### missing-tags (39)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/self/morning-lockout-1-zpt-core-plan.md`
 - `context/work/self/morning-lockout-2-android-plan.md`
 - `context/work/self/morning-lockout-3-windows-plan.md`
+- `context/work/systems/claude-cockpit-needs-cards-orchestrator-plan.md`
 - `context/work/systems/claude-code-builder-plan.md`
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -231,8 +232,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
-- `context/work/systems/plans-run-start-to-finish-plan.md`
-- _…and 23 more_
+- _…and 24 more_
 
 ### missing-frontmatter (56)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-09 14:13:09** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-09 14:24:18** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
