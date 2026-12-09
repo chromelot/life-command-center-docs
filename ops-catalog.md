@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **147 issue(s)** across 302 context files.
+⚠ **149 issue(s)** across 303 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,12 +194,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (25)
+### missing-updated (26)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
 - `context/work/systems/hub-shell-connector-plan.md`
+- `context/work/systems/keep-plan-runs-moving-plan.md`
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
@@ -209,19 +210,19 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/zpt-plan-start-run-smoke-plan.md`
 - `context/work/turbo-gear/crm-pipedrive-assets-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
-- `context/work/turbo-gear/hiring-onboarding-cutover-plan.md`
-- _…and 10 more_
+- _…and 11 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (25)
+### missing-tags (26)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
 - `context/work/systems/hub-shell-connector-plan.md`
+- `context/work/systems/keep-plan-runs-moving-plan.md`
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
@@ -231,8 +232,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/zpt-plan-start-run-smoke-plan.md`
 - `context/work/turbo-gear/crm-pipedrive-assets-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
-- `context/work/turbo-gear/hiring-onboarding-cutover-plan.md`
-- _…and 10 more_
+- _…and 11 more_
 
 ### missing-frontmatter (52)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-09 06:36:34** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-09 06:40:35** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
