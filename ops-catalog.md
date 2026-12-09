@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **154 issue(s)** across 307 context files.
+⚠ **156 issue(s)** across 308 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,10 +194,11 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (27)
+### missing-updated (28)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/claude-code-builder-plan.md`
+- `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
 - `context/work/systems/hub-shell-connector-plan.md`
@@ -209,17 +210,17 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/zpt-plan-connector-manage-plan.md`
 - `context/work/systems/zpt-plan-start-run-smoke-2-plan.md`
 - `context/work/systems/zpt-plan-start-run-smoke-plan.md`
-- `context/work/turbo-gear/crm-pipedrive-assets-plan.md`
-- _…and 12 more_
+- _…and 13 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (27)
+### missing-tags (28)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/claude-code-builder-plan.md`
+- `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
 - `context/work/systems/hub-shell-connector-plan.md`
@@ -231,8 +232,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/zpt-plan-connector-manage-plan.md`
 - `context/work/systems/zpt-plan-start-run-smoke-2-plan.md`
 - `context/work/systems/zpt-plan-start-run-smoke-plan.md`
-- `context/work/turbo-gear/crm-pipedrive-assets-plan.md`
-- _…and 12 more_
+- _…and 13 more_
 
 ### missing-frontmatter (55)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-09 07:34:27** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-09 07:35:06** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
