@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **164 issue(s)** across 312 context files.
+⚠ **166 issue(s)** across 313 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (32)
+### missing-updated (33)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/self/morning-lockout-1-zpt-core-plan.md`
@@ -209,14 +209,14 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
-- `context/work/systems/start-run-cloud-agent-plan.md`
-- _…and 17 more_
+- `context/work/systems/plans-run-start-to-finish-plan.md`
+- _…and 18 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (32)
+### missing-tags (33)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/self/morning-lockout-1-zpt-core-plan.md`
@@ -231,8 +231,8 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-build-plan.md`
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
-- `context/work/systems/start-run-cloud-agent-plan.md`
-- _…and 17 more_
+- `context/work/systems/plans-run-start-to-finish-plan.md`
+- _…and 18 more_
 
 ### missing-frontmatter (55)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-09 10:41:13** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-09 10:45:36** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
