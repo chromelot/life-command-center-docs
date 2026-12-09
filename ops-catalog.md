@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **125 issue(s)** across 291 context files.
+⚠ **127 issue(s)** across 292 context files.
 
 ### stale (37)
 - `context/README.md` — 224d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 224d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (14)
+### missing-updated (15)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -204,6 +204,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
+- `context/work/turbo-gear/knack-gaps-pilot-fundamentals-plan.md`
 - `context/work/turbo-gear/pilot-environment-and-promote-page-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 - `context/work/turbo-gear/tg-design-live-session-fixes-plan.md`
@@ -214,7 +215,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (14)
+### missing-tags (15)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
@@ -224,6 +225,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/marketing-sites-capture-plan.md`
 - `context/work/systems/phone-morning-stack-widget-polish-plan.md`
 - `context/work/turbo-gear/design-connector-fast-prototyping-plan.md`
+- `context/work/turbo-gear/knack-gaps-pilot-fundamentals-plan.md`
 - `context/work/turbo-gear/pilot-environment-and-promote-page-plan.md`
 - `context/work/turbo-gear/pixieset-demo-migration-plan.md`
 - `context/work/turbo-gear/tg-design-live-session-fixes-plan.md`
@@ -264,7 +266,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-08 18:11:51** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-08 18:36:17** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
