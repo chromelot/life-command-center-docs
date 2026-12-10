@@ -201,6 +201,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/self/morning-lockout-2-android-plan.md`
 - `context/work/self/morning-lockout-3-windows-plan.md`
 - `context/work/self/skin-medical-history-context-plan.md`
+- `context/work/systems/bench-cursor-plan.md`
 - `context/work/systems/claude-cockpit-needs-cards-orchestrator-plan.md`
 - `context/work/systems/claude-cockpit-needs-cards-orchestrator-r2-plan.md`
 - `context/work/systems/claude-code-builder-plan.md`
@@ -209,7 +210,6 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/driver-default-check-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
-- `context/work/systems/hub-shell-connector-plan.md`
 - _…and 41 more_
 
 ### missing-status (2)
@@ -223,6 +223,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/self/morning-lockout-2-android-plan.md`
 - `context/work/self/morning-lockout-3-windows-plan.md`
 - `context/work/self/skin-medical-history-context-plan.md`
+- `context/work/systems/bench-cursor-plan.md`
 - `context/work/systems/claude-cockpit-needs-cards-orchestrator-plan.md`
 - `context/work/systems/claude-cockpit-needs-cards-orchestrator-r2-plan.md`
 - `context/work/systems/claude-code-builder-plan.md`
@@ -231,7 +232,6 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/driver-default-check-plan.md`
 - `context/work/systems/hevy-set-detail-import-plan.md`
-- `context/work/systems/hub-shell-connector-plan.md`
 - _…and 41 more_
 
 ### missing-frontmatter (65)
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-10 08:35:57** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-10 08:36:29** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
