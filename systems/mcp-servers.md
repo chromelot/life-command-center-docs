@@ -98,12 +98,14 @@ Domain: chromelot. Sales Pipeline 1, CS Pipeline 6, Dormant Pipeline 12. Full co
 ### notion-personal — Personal Notion
 
 - **Token**: `secrets/notion-personal.json` (not in repo)
+- **Claude**: remote connector [notion-claude](#notion-claude)
 - **Role**: Projects, milestones, inboxes, meeting logs, journals, time-block databases, health data
 - **Schemas**: → [notion-databases.md](notion-databases.md)
 
 ### notion — Business / Work Notion
 
-- **Token**: local secrets only (not in repo)
+- **Token**: `secrets/notion-work.json` (not in repo)
+- **Claude**: remote connector [notion-claude](#notion-claude)
 - **Role**: CL tasks, CL projects, TG features, team performance records, recurring task assignments
 - **Schemas**: → [notion-databases.md](notion-databases.md)
 
@@ -151,6 +153,7 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 ### google — Gmail, Calendar, Drive, Sheets
 
 - **Capabilities**: List/create/update/delete events, Gmail send/read, Drive read/list/share, Sheets append/update
+- **Claude mail**: [gmail-claude](#gmail-claude). This Cursor server remains the calendar, Drive, and Sheets path.
 - **Three calendars**:
   - **Work**: default / `aaron@chromelot.com` — business meetings, client calls
   - **Personal**: `hoegenauera@gmail.com` — personal appointments, social, medical
@@ -388,6 +391,33 @@ In Claude, go to Settings → Connectors → Add custom connector, name it **Pap
 | Papersign | `paperform_papersign_read`, `paperform_papersign_write` |
 | File URL signing | `paperform_files` |
 | Raw API access | `paperform_request` |
+
+### gmail-claude — personal and work Gmail for Claude
+
+Two Workers, one mailbox each. Each one refuses to answer if Google returns a different address.
+
+- **Personal**: `https://gmail-personal-claude.aaron-4ad.workers.dev/mcp` for `hoegenauera@gmail.com`. Sign-in file `secrets/gmail-personal-claude.json`.
+- **Work**: `https://gmail-work-claude.aaron-4ad.workers.dev/mcp` for `aaron@chromelot.com`. Sign-in file `secrets/gmail-work-claude.json`.
+- **Path**: `mcp/gmail-claude/`
+- **Deploy**: `node scripts/deploy-gmail-claude.mjs`
+- **Tools**: `gmail_status`, `gmail_guide`, `gmail_read`, `gmail_write`, `gmail_request`. None are marked destructive, so Always allow does not ask. New tool names are frozen in `mcp/connector-tools.frozen.json`.
+- **Work sign-in**: the existing `aaron@chromelot.com` Google refresh token (read, send, modify, and settings reads). A dedicated full-mailbox token in `secrets/gmail-work-claude-google.json` (`https://mail.google.com/`) is used instead when it is present. Create it with `node scripts/google-oauth-claude-gmail.mjs --account work --open`, then deploy again. That script does not change the shared MCP token.
+- **Personal sign-in**: `secrets/gmail-personal-claude-google.json` from `node scripts/google-oauth-claude-gmail.mjs --account personal --open`. Until that file refreshes, the connector stays up and `gmail_status` says Google is not connected. The older `secrets/google-personal-gmail.json` token is read-only and Google rejected it.
+
+In Claude, add a custom connector, paste the `/mcp` URL, leave advanced OAuth empty, and enter `loginPassphrase`. Set each tool to Always allow.
+
+### notion-claude — personal and work Notion for Claude
+
+Two Workers. Each one checks the integration's workspace and refuses the other.
+
+- **Personal**: `https://notion-personal-claude.aaron-4ad.workers.dev/mcp` for the Personal workspace (`secrets/notion-personal.json`). Sign-in file `secrets/notion-personal-claude.json`.
+- **Work**: `https://notion-work-claude.aaron-4ad.workers.dev/mcp` for the Chrome Lot workspace (`secrets/notion-work.json`). Sign-in file `secrets/notion-work-claude.json`.
+- **Path**: `mcp/notion-claude/`
+- **Deploy**: `node scripts/deploy-notion-claude.mjs`
+- **Tools**: `notion_status`, `notion_guide`, `notion_read`, `notion_write`, `notion_request`. Notion API version `2022-06-28`. `notion_request` can pass another `version`.
+- **Reach**: whatever that integration is already allowed to see and change. A page that is not shared with the integration stays hidden.
+
+Connect in Claude the same way as Gmail, and set each tool to Always allow.
 
 ### neptune-printer — Elegoo Neptune 4 Pro (Moonraker / Klipper)
 
