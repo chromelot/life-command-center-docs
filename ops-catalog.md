@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **230 issue(s)** across 350 context files.
+⚠ **232 issue(s)** across 351 context files.
 
 ### stale (37)
 - `context/README.md` — 226d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 226d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (60)
+### missing-updated (61)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/self/morning-lockout-1-zpt-core-plan.md`
@@ -210,13 +210,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/driver-default-check-plan.md`
-- _…and 45 more_
+- _…and 46 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (60)
+### missing-tags (61)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/self/morning-lockout-1-zpt-core-plan.md`
@@ -232,7 +232,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
 - `context/work/systems/driver-default-check-plan.md`
-- _…and 45 more_
+- _…and 46 more_
 
 ### missing-frontmatter (65)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-11 07:08:15** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-11 07:10:27** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
