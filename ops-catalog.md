@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-11 18:25:22** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-11 18:39:04** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
