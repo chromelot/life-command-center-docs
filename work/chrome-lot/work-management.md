@@ -23,7 +23,7 @@ Each **business day** in the review week gets a row in the ops briefing **DAILY 
 | Normal | 5–7 |
 | High | 8+ |
 
-Kevin's **Daily Operations Check-In** / **Daily Closeout** (Process Street) are the human record — cross-check in the meeting when briefing flags call-ins, backups, or unassigned jobs.
+When the briefing flags call-ins, backups, or unassigned jobs, cross-check Kevin's reporting and the open work in Turbo Gear during the meeting. For historical records, see the [Process Street cutover notes](operations.md#process-street-cutover).
 
 ## Backups required
 
@@ -93,6 +93,6 @@ Full quarterly Picture-of-Success read remains **quarterly plan** only.
 
 ## See also
 
-- [operations.md](operations.md) — Process Street daily workflows, Kevin reporting
+- [operations.md](operations.md) — Process Street cutover and Kevin reporting
 - [../../skills/weekly-ops/SKILL.md](../../skills/weekly-ops/SKILL.md) — Phase 1.3 + Phase 2.1 hiring + in-phase dept health tables
 - [../../systems/notion-databases.md](../../systems/notion-databases.md) — Departments + Weekly Ops Log fields

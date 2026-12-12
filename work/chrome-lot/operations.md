@@ -35,9 +35,11 @@ Skips photographers with **Exclude from Photographer Table** (`field_1382`).
 | field_1338 | Below Expectations or blank |
 | field_985 | ≥ 30 days since logged perf 1:1 |
 
-## Process Street — recurring workflows
+## Process Street cutover
 
-Active templates Aaron's team runs day-to-day:
+Process Street is retired when Aaron confirms the Turbo Gear cutover and cancels the subscription. Keep the source records read-only for recovery. Follow the [workflow decisions](../turbo-gear/process-street-phase-out-decisions.md) for each replacement. Turbo Gear holds the training library and recurring checklists.
+
+Legacy templates used before cutover:
 
 - Daily Closeout
 - Daily Operations Check-In
