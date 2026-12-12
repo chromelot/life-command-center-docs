@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **256 issue(s)** across 369 context files.
+⚠ **258 issue(s)** across 370 context files.
 
 ### stale (37)
 - `context/README.md` — 227d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 227d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (70)
+### missing-updated (71)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/finances/personal-finance-foundations-plan.md`
@@ -210,13 +210,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/cockpit-e2e-trial-plan.md`
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
-- _…and 55 more_
+- _…and 56 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (70)
+### missing-tags (71)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/finances/personal-finance-foundations-plan.md`
@@ -232,7 +232,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/cockpit-e2e-trial-plan.md`
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
-- _…and 55 more_
+- _…and 56 more_
 
 ### missing-frontmatter (71)
 - `context/self/recovery-2026-08.md` — no-frontmatter
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-12 12:12:03** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-12 12:15:08** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
