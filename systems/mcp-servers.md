@@ -211,7 +211,7 @@ Process Street's remote MCP (~105 tools, workflow authoring) requires **OAuth lo
 - **Role** — Plan and manage work in ZPT. Call `planner_guide` for the full tool list. The connector reads committed GitHub `main` for Life Command Center (`lcc`) and the Turbo Gear app (`fe`), API (`api`), and work hub (`hub`). `queue_plan` validates and commits the plan and creates one ZPT task per step. Claude can edit or delete plans, tick steps with evidence, finish or cancel plans, and create, update, reorder, complete, or delete ZPT projects and tasks. `zpt_api_map` and `zpt_call` cover other ZPT reads and writes. The connector also offers ZPT change and pilot actions.
 - **Sign-in** — The OAuth passphrase is stored as `loginPassphrase` in `secrets/zpt-plan.json`. The same ChatGPT and Claude redirect rules apply as for the life-log connector. Worker settings include `GITHUB_TOKEN`, `DEV_REPORT_TOKEN`, `LOGIN_PASSPHRASE`, `TOKEN_SECRET`, `LCC_HUB_ORIGIN`, and `LCC_HUB_BEARER_TOKEN`.
 - **Deploy** — Run `node scripts/deploy-zpt-plan.mjs`. With `--queue-smoke`, it queues a temporary plan, reads its tasks and status, cancels it, and removes its file and project.
-- **Claude** — Connect using the `mcpUrl` in Settings → Connectors. Use a separate Project from the life log and the prompt in `mcp/zpt-plan/README.md`. Claude can use `start_run` to launch the local Cursor coordinator when Aaron asks, then check, reply to, or stop that job.
+- **Claude** — Connect using the `mcpUrl` in Settings → Connectors. Use a separate Project from the life log and the prompt in `mcp/zpt-plan/README.md`. Claude can use `start_run` to start a plan on the plan driver on lcc-hub when Aaron asks, and `run_status` to check it.
 
 ### hub-shell — PowerShell and file access for Claude
 
