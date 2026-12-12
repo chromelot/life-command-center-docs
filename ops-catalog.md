@@ -174,7 +174,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 ## Health / staleness
 
 <!-- AUTO:HEALTH_REPORT -->
-⚠ **250 issue(s)** across 364 context files.
+⚠ **253 issue(s)** across 366 context files.
 
 ### stale (37)
 - `context/README.md` — 227d old (threshold 180d)
@@ -194,7 +194,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/skills/index.md` — 227d old (threshold 180d)
 - _…and 22 more_
 
-### missing-updated (68)
+### missing-updated (69)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/finances/personal-finance-foundations-plan.md`
@@ -210,13 +210,13 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/cockpit-e2e-trial-plan.md`
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
-- _…and 53 more_
+- _…and 54 more_
 
 ### missing-status (2)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 
-### missing-tags (68)
+### missing-tags (69)
 - `context/archive/skills/execution-plan-author.md`
 - `context/archive/skills/execution-plan-run.md`
 - `context/work/finances/personal-finance-foundations-plan.md`
@@ -232,9 +232,9 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/work/systems/cockpit-e2e-trial-plan.md`
 - `context/work/systems/coordinator-trial-plan.md`
 - `context/work/systems/delivery-overhaul-fixes-plan.md`
-- _…and 53 more_
+- _…and 54 more_
 
-### missing-frontmatter (69)
+### missing-frontmatter (70)
 - `context/self/recovery-2026-08.md` — no-frontmatter
 - `context/skills/annual-plan/SKILL.md` — no-frontmatter
 - `context/skills/plan-qa/SKILL.md` — no-frontmatter
@@ -250,7 +250,7 @@ Project runbooks: `context/projects/plex-media-stack.md`, `n8n/README.md`.
 - `context/systems/notion-databases.md` — no-frontmatter
 - `context/systems/notion-guides/cl-bot-first-time-setup.md` — no-frontmatter
 - `context/systems/notion-guides/cl-bot.md` — no-frontmatter
-- _…and 54 more_
+- _…and 55 more_
 
 ### broken-see-also (6)
 - `context/systems/audiobook-pipeline.md` — ../../output/audiobook-handoff-2026-05-05.md
@@ -268,7 +268,7 @@ Full audit: `node scripts/audit-context.mjs`
 ## Last generated
 
 <!-- AUTO:LAST_GENERATED -->
-**2026-12-12 08:08:19** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
+**2026-12-12 08:10:18** (America/Chicago) — source: `scripts/generate-ops-catalog.mjs`
 <!-- /AUTO:LAST_GENERATED -->
 
 ## See also
