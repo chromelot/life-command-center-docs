@@ -2,6 +2,8 @@
 
 > **ARCHIVE — read-only history (2026-11-23).** Turbo Gear is the live CRM → [`tg-crm.md`](tg-crm.md). Pipedrive sync **froze** 2026-11-23T15:39:54.830Z (9:39 America/Chicago); webhooks unregistered; **agents must not write** to Pipedrive. Subscription remains until Aaron cancels — do not instruct anyone to cancel it as part of routine agent work.
 
+> **UI reference (2026-12-11):** screenshots of Pipedrive's tables, navigation, menus and filter modals, with an `INDEX.md`, are at `\\192.168.1.92\home\pipedrive-ui-reference` (copy on tg-hub at `C:\Tools\pipedrive-ui-reference`). Use them as design reference for Turbo Gear CRM screens. Recovery exports and their status: [`tg-crm.md`](tg-crm.md), Pipedrive (archive only).
+
 # Pipedrive — pipelines, stages, user IDs, quirks (archive)
 
 Former Chrome Lot CRM. Domain: `chromelot`. Kept for ID mapping and historical context during cutover.
