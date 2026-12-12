@@ -339,6 +339,8 @@ The read-only Worker in `mcp/knack-hiring-claude/` lets Claude read records from
 
 ### zapier-export — Zapier export file parser (n8n migration)
 
+- **Zapier is for understanding Zaps only (Aaron, 2026-12-12).** Never use the Zapier connector's app actions or API-request tools to search or act on another service; use that service's own connector. Zapier is being phased out and bills by usage.
+
 - **Location**: `mcp/zapier/` in workspace (file-based, no live Zapier API)
 - **Registered as**: `zapier-export` in `.cursor/mcp.json`
 - **Auth**: none — reads JSON from disk via `ZAPIER_EXPORT_PATH` in `secrets/zapier.env`
